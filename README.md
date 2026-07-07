@@ -56,35 +56,35 @@ git clone https://github.com/your-username/BrainQuest.git
 ### 🏠 Home Page
 Select a quiz topic before starting.
 
-![Home Page](screenshots/home.png)
+![Home Page](screenshots/screenshots/screenshots/home.png)
 
 ---
 
 ### 📚 Topic Selection
 Choose a category such as General Knowledge, Science, or Math.
 
-![Topic Selection](screenshots/topic-selection.png)
+![Topic Selection](screenshots/screenshots/screenshots/topic-selection.png)
 
 ---
 
 ### ❓ Quiz Interface
 Answer multiple-choice questions one by one.
 
-![Quiz Question](screenshots/quiz-question.png)
+![Quiz Question](screenshots/screenshots/screenshots/quiz-question.png)
 
 ---
 
 ### ✅ Answer Feedback
 Correct answers are highlighted in green and incorrect answers in red.
 
-![Answer Feedback](screenshots/answer-feedback.png)
+![Answer Feedback](screenshots/screenshots/screenshots/answer-feedback.png)
 
 ---
 
 ### 🏆 Final Score
 View your final score and restart the quiz.
 
-![Final Score](screenshots/final-score.png)
+![Final Score](screenshots/screenshots/screenshots/final-score.png)
 
 ## 🎯 Future Enhancements
 
